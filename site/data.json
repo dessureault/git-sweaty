@@ -7145,6 +7145,24 @@
       "type": "VirtualRide",
       "url": "https://www.strava.com/activities/21192298422",
       "year": 2026
+    },
+    {
+      "date": "2026-12-02",
+      "hour": 14,
+      "name": "Tempus fugit love",
+      "subtype": "VirtualRide",
+      "type": "VirtualRide",
+      "url": "https://www.strava.com/activities/21207344620",
+      "year": 2026
+    },
+    {
+      "date": "2026-12-03",
+      "hour": 7,
+      "name": "Morning Run",
+      "subtype": "Run",
+      "type": "Run",
+      "url": "https://www.strava.com/activities/21213817034",
+      "year": 2026
     }
   ],
   "aggregates": {
@@ -13191,6 +13209,15 @@
           "distance": 7008.5,
           "elevation_gain": 20.0,
           "moving_time": 2417.0
+        },
+        "2026-12-03": {
+          "activity_ids": [
+            "21213817034"
+          ],
+          "count": 1,
+          "distance": 6206.3,
+          "elevation_gain": 13.0,
+          "moving_time": 2061.0
         }
       },
       "TrailRun": {
@@ -13692,6 +13719,15 @@
           "distance": 49088.5,
           "elevation_gain": 76.0,
           "moving_time": 4541.0
+        },
+        "2026-12-02": {
+          "activity_ids": [
+            "21207344620"
+          ],
+          "count": 1,
+          "distance": 71656.5,
+          "elevation_gain": 111.0,
+          "moving_time": 7231.0
         }
       },
       "VirtualRun": {
@@ -13883,7 +13919,7 @@
       }
     }
   },
-  "generated_at": "2026-12-02T15:45:23.819438+00:00",
+  "generated_at": "2026-12-03T17:33:24.979641+00:00",
   "other_bucket": "OtherSports",
   "profile_url": "https://www.strava.com/athletes/44645247",
   "repo": "dessureault/git-sweaty",

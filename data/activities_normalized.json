@@ -10320,5 +10320,31 @@
     "start_date_local": "2026-12-01T12:10:11Z",
     "type": "VirtualRide",
     "year": 2026
+  },
+  {
+    "date": "2026-12-02",
+    "distance": 71656.5,
+    "elevation_gain": 111.0,
+    "id": "21207344620",
+    "moving_time": 7231.0,
+    "name": "Tempus fugit love",
+    "raw_activity_type": "VirtualRide",
+    "raw_type": "VirtualRide",
+    "start_date_local": "2026-12-02T14:51:52Z",
+    "type": "VirtualRide",
+    "year": 2026
+  },
+  {
+    "date": "2026-12-03",
+    "distance": 6206.3,
+    "elevation_gain": 13.0,
+    "id": "21213817034",
+    "moving_time": 2061.0,
+    "name": "Morning Run",
+    "raw_activity_type": "Run",
+    "raw_type": "Run",
+    "start_date_local": "2026-12-03T07:14:24Z",
+    "type": "Run",
+    "year": 2026
   }
 ]
