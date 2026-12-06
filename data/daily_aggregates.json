@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-06T16:37:44.781849+00:00",
+  "generated_at": "2026-12-06T22:57:39.150483+00:00",
   "years": {
     "2023": {
       "Hike": {
@@ -6062,6 +6062,15 @@
           "distance": 7823.5,
           "elevation_gain": 31.0,
           "moving_time": 2586.0
+        },
+        "2026-12-06": {
+          "activity_ids": [
+            "21253939066"
+          ],
+          "count": 1,
+          "distance": 5700.7,
+          "elevation_gain": 18.0,
+          "moving_time": 1883.0
         }
       },
       "TrailRun": {
