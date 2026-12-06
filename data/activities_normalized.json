@@ -10346,5 +10346,18 @@
     "start_date_local": "2026-12-03T07:14:24Z",
     "type": "Run",
     "year": 2026
+  },
+  {
+    "date": "2026-12-05",
+    "distance": 7823.5,
+    "elevation_gain": 31.0,
+    "id": "21241438952",
+    "moving_time": 2586.0,
+    "name": "Montr\u00e9al, la o\u00f9 t\u2019as plus de chance de parler a un \u00e9cureuil que de sourire a un coureur",
+    "raw_activity_type": "Run",
+    "raw_type": "Run",
+    "start_date_local": "2026-12-05T13:17:37Z",
+    "type": "Run",
+    "year": 2026
   }
 ]
