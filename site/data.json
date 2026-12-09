@@ -7190,6 +7190,15 @@
       "type": "VirtualRide",
       "url": "https://www.strava.com/activities/21279838791",
       "year": 2026
+    },
+    {
+      "date": "2026-12-09",
+      "hour": 6,
+      "name": "Douce brise hivernale sur la sucette \ud83c\udf6d",
+      "subtype": "Run",
+      "type": "Run",
+      "url": "https://www.strava.com/activities/21284729954",
+      "year": 2026
     }
   ],
   "aggregates": {
@@ -13263,6 +13272,15 @@
           "distance": 5700.7,
           "elevation_gain": 18.0,
           "moving_time": 1883.0
+        },
+        "2026-12-09": {
+          "activity_ids": [
+            "21284729954"
+          ],
+          "count": 1,
+          "distance": 4773.3,
+          "elevation_gain": 11.0,
+          "moving_time": 1596.0
         }
       },
       "TrailRun": {
@@ -13973,7 +13991,7 @@
       }
     }
   },
-  "generated_at": "2026-12-09T01:47:48.799279+00:00",
+  "generated_at": "2026-12-09T14:26:04.489976+00:00",
   "other_bucket": "OtherSports",
   "profile_url": "https://www.strava.com/athletes/44645247",
   "repo": "dessureault/git-sweaty",
