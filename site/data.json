@@ -7181,6 +7181,15 @@
       "type": "Run",
       "url": "https://www.strava.com/activities/21253939066",
       "year": 2026
+    },
+    {
+      "date": "2026-12-08",
+      "hour": 17,
+      "name": "Jamais fun un vingt",
+      "subtype": "VirtualRide",
+      "type": "VirtualRide",
+      "url": "https://www.strava.com/activities/21279838791",
+      "year": 2026
     }
   ],
   "aggregates": {
@@ -13764,6 +13773,15 @@
           "distance": 71656.5,
           "elevation_gain": 111.0,
           "moving_time": 7231.0
+        },
+        "2026-12-08": {
+          "activity_ids": [
+            "21279838791"
+          ],
+          "count": 1,
+          "distance": 35250.9,
+          "elevation_gain": 54.0,
+          "moving_time": 3447.0
         }
       },
       "VirtualRun": {
@@ -13955,7 +13973,7 @@
       }
     }
   },
-  "generated_at": "2026-12-08T15:59:10.685715+00:00",
+  "generated_at": "2026-12-09T01:47:48.799279+00:00",
   "other_bucket": "OtherSports",
   "profile_url": "https://www.strava.com/athletes/44645247",
   "repo": "dessureault/git-sweaty",
