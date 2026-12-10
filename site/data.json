@@ -7199,6 +7199,15 @@
       "type": "Run",
       "url": "https://www.strava.com/activities/21284729954",
       "year": 2026
+    },
+    {
+      "date": "2026-12-09",
+      "hour": 12,
+      "name": "Afternoon Ride",
+      "subtype": "VirtualRide",
+      "type": "VirtualRide",
+      "url": "https://www.strava.com/activities/21289296865",
+      "year": 2026
     }
   ],
   "aggregates": {
@@ -13800,6 +13809,15 @@
           "distance": 35250.9,
           "elevation_gain": 54.0,
           "moving_time": 3447.0
+        },
+        "2026-12-09": {
+          "activity_ids": [
+            "21289296865"
+          ],
+          "count": 1,
+          "distance": 57057.7,
+          "elevation_gain": 86.0,
+          "moving_time": 5438.0
         }
       },
       "VirtualRun": {
@@ -13991,7 +14009,7 @@
       }
     }
   },
-  "generated_at": "2026-12-09T14:26:04.489976+00:00",
+  "generated_at": "2026-12-10T05:12:33.077416+00:00",
   "other_bucket": "OtherSports",
   "profile_url": "https://www.strava.com/athletes/44645247",
   "repo": "dessureault/git-sweaty",
