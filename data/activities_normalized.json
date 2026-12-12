@@ -10424,5 +10424,18 @@
     "start_date_local": "2026-12-10T15:14:01Z",
     "type": "VirtualRide",
     "year": 2026
+  },
+  {
+    "date": "2026-12-11",
+    "distance": 6484.2,
+    "elevation_gain": 12.0,
+    "id": "21308698744",
+    "moving_time": 2103.0,
+    "name": "J'ai regard\u00e9 les souliers longtemps avant d'partir",
+    "raw_activity_type": "Run",
+    "raw_type": "Run",
+    "start_date_local": "2026-12-11T08:25:28Z",
+    "type": "Run",
+    "year": 2026
   }
 ]

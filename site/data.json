@@ -7217,6 +7217,15 @@
       "type": "VirtualRide",
       "url": "https://www.strava.com/activities/21302239120",
       "year": 2026
+    },
+    {
+      "date": "2026-12-11",
+      "hour": 8,
+      "name": "J'ai regard\u00e9 les souliers longtemps avant d'partir",
+      "subtype": "Run",
+      "type": "Run",
+      "url": "https://www.strava.com/activities/21308698744",
+      "year": 2026
     }
   ],
   "aggregates": {
@@ -13299,6 +13308,15 @@
           "distance": 4773.3,
           "elevation_gain": 11.0,
           "moving_time": 1596.0
+        },
+        "2026-12-11": {
+          "activity_ids": [
+            "21308698744"
+          ],
+          "count": 1,
+          "distance": 6484.2,
+          "elevation_gain": 12.0,
+          "moving_time": 2103.0
         }
       },
       "TrailRun": {
@@ -14027,7 +14045,7 @@
       }
     }
   },
-  "generated_at": "2026-12-11T10:51:23.887220+00:00",
+  "generated_at": "2026-12-12T04:00:11.433992+00:00",
   "other_bucket": "OtherSports",
   "profile_url": "https://www.strava.com/athletes/44645247",
   "repo": "dessureault/git-sweaty",
