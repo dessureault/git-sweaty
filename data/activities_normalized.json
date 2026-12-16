@@ -10463,5 +10463,18 @@
     "start_date_local": "2026-12-15T18:17:42Z",
     "type": "VirtualRide",
     "year": 2026
+  },
+  {
+    "date": "2026-12-16",
+    "distance": 5539.8,
+    "elevation_gain": 13.0,
+    "id": "21365474557",
+    "moving_time": 1933.0,
+    "name": "Je vais commencer le yoga \ud83e\uddbd",
+    "raw_activity_type": "Run",
+    "raw_type": "Run",
+    "start_date_local": "2026-12-16T06:54:56Z",
+    "type": "Run",
+    "year": 2026
   }
 ]
