@@ -10450,5 +10450,18 @@
     "start_date_local": "2026-12-12T15:16:32Z",
     "type": "Run",
     "year": 2026
+  },
+  {
+    "date": "2026-12-15",
+    "distance": 46532.4,
+    "elevation_gain": 73.0,
+    "id": "21360822240",
+    "moving_time": 4530.0,
+    "name": "2x20",
+    "raw_activity_type": "VirtualRide",
+    "raw_type": "VirtualRide",
+    "start_date_local": "2026-12-15T18:17:42Z",
+    "type": "VirtualRide",
+    "year": 2026
   }
 ]
